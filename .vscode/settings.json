@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "git.path": "/usr/bin/git",
+  "terminal.integrated.env.linux": {
+    "PATH": "${env:HOME}/.dotnet:${env:PATH}",
+    "DOTNET_ROOT": "${env:HOME}/.dotnet",
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+  }
+}

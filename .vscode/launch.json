@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+
+    {
+      "name": "AlphaDefect 小规模 CPU 训练（128 步）",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/.vscode/cpu_smoke.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "subProcess": true,
+      "preLaunchTask": "AlphaDefect 准备 CPU 训练"
+    }
+  ]
+}
